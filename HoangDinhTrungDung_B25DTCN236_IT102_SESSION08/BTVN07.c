@@ -1,0 +1,27 @@
+#include <stdio.h>
+
+int main() {
+    int n;
+    printf("Nhap so phan tu cua mang: ");
+    scanf("%d", &n);
+
+    int arr[100]; 
+
+    for (int i = 0; i < n; i++) {
+        printf("Nhap phan tu thu %d: ", i + 1);
+        scanf("%d", &arr[i]);
+
+        while (arr[i] % 2 == 0) {
+            printf("Gia tri khong hop le! Vui long nhap so le: ");
+            scanf("%d", &arr[i]);
+        }
+    }
+
+    printf("Mang vua nhap la: ");
+    for (int i = 0; i < n; i++) {
+        printf("%d ", arr[i]);
+    }
+
+    return 0;
+}
+
